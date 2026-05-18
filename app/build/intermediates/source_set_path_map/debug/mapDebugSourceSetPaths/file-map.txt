@@ -1,0 +1,52 @@
+com.example.pashuaahar.app-savedstate-ktx-1.2.1-0 C:\Users\vardh\.gradle\caches\8.13\transforms\03086330c4f2f0ac406a835a848ea0aa\transformed\savedstate-ktx-1.2.1\res
+com.example.pashuaahar.app-activity-1.8.0-1 C:\Users\vardh\.gradle\caches\8.13\transforms\0b1a3a2727283f1e88d61e79b2de3452\transformed\activity-1.8.0\res
+com.example.pashuaahar.app-lifecycle-runtime-ktx-2.6.2-2 C:\Users\vardh\.gradle\caches\8.13\transforms\106228ad90b1722584466c4465b81ae4\transformed\lifecycle-runtime-ktx-2.6.2\res
+com.example.pashuaahar.app-navigation-runtime-ktx-2.7.4-3 C:\Users\vardh\.gradle\caches\8.13\transforms\12737ff1cc935c232bdf507ba405cb04\transformed\navigation-runtime-ktx-2.7.4\res
+com.example.pashuaahar.app-startup-runtime-1.1.1-4 C:\Users\vardh\.gradle\caches\8.13\transforms\148b417cdcdcda26f28be51e50315a83\transformed\startup-runtime-1.1.1\res
+com.example.pashuaahar.app-savedstate-1.2.1-5 C:\Users\vardh\.gradle\caches\8.13\transforms\19aefbbe117d1f3b85dd8366651f3399\transformed\savedstate-1.2.1\res
+com.example.pashuaahar.app-lifecycle-runtime-2.6.2-6 C:\Users\vardh\.gradle\caches\8.13\transforms\1b9ee8f80637c69dd49a292761262c3c\transformed\lifecycle-runtime-2.6.2\res
+com.example.pashuaahar.app-annotation-experimental-1.3.0-7 C:\Users\vardh\.gradle\caches\8.13\transforms\1da676d423d65301c2cfe35dbabacd59\transformed\annotation-experimental-1.3.0\res
+com.example.pashuaahar.app-profileinstaller-1.3.0-8 C:\Users\vardh\.gradle\caches\8.13\transforms\2101722fcb3003059361a0bebea9cc67\transformed\profileinstaller-1.3.0\res
+com.example.pashuaahar.app-cardview-1.0.0-9 C:\Users\vardh\.gradle\caches\8.13\transforms\2594203177697c2a0f97d022a568cc02\transformed\cardview-1.0.0\res
+com.example.pashuaahar.app-navigation-runtime-2.7.4-10 C:\Users\vardh\.gradle\caches\8.13\transforms\3124c0d6c1ecca3eec760ab2fac1ba7c\transformed\navigation-runtime-2.7.4\res
+com.example.pashuaahar.app-recyclerview-1.1.0-11 C:\Users\vardh\.gradle\caches\8.13\transforms\31b485fcd7f876946217110f1c615b66\transformed\recyclerview-1.1.0\res
+com.example.pashuaahar.app-drawerlayout-1.1.1-12 C:\Users\vardh\.gradle\caches\8.13\transforms\3a592b059c0b33290bf781e74ffcd2bc\transformed\drawerlayout-1.1.1\res
+com.example.pashuaahar.app-activity-ktx-1.8.0-13 C:\Users\vardh\.gradle\caches\8.13\transforms\3b5ea19a23d20dbc5817af16ac689d9b\transformed\activity-ktx-1.8.0\res
+com.example.pashuaahar.app-fragment-ktx-1.6.0-14 C:\Users\vardh\.gradle\caches\8.13\transforms\3eb259573a73cca3d48e3e310a6baa74\transformed\fragment-ktx-1.6.0\res
+com.example.pashuaahar.app-navigation-ui-ktx-2.7.4-15 C:\Users\vardh\.gradle\caches\8.13\transforms\407025195a1db9c8818874a577b9140c\transformed\navigation-ui-ktx-2.7.4\res
+com.example.pashuaahar.app-coordinatorlayout-1.1.0-16 C:\Users\vardh\.gradle\caches\8.13\transforms\4ea924b265c89abdb6beaf500ef90976\transformed\coordinatorlayout-1.1.0\res
+com.example.pashuaahar.app-appcompat-resources-1.6.1-17 C:\Users\vardh\.gradle\caches\8.13\transforms\50c0ee875ab74d69048b2dcbd4dda4e3\transformed\appcompat-resources-1.6.1\res
+com.example.pashuaahar.app-appcompat-1.6.1-18 C:\Users\vardh\.gradle\caches\8.13\transforms\5319d769f089b66542d2d2a7f6cab3eb\transformed\appcompat-1.6.1\res
+com.example.pashuaahar.app-emoji2-views-helper-1.2.0-19 C:\Users\vardh\.gradle\caches\8.13\transforms\543afda4e50dbfc777044bc95d4abe7b\transformed\emoji2-views-helper-1.2.0\res
+com.example.pashuaahar.app-core-runtime-2.2.0-20 C:\Users\vardh\.gradle\caches\8.13\transforms\59227fd9695f98c656185ff3425ef5d7\transformed\core-runtime-2.2.0\res
+com.example.pashuaahar.app-constraintlayout-2.1.4-21 C:\Users\vardh\.gradle\caches\8.13\transforms\5fcdd7f779a177db79a09958be2f13ca\transformed\constraintlayout-2.1.4\res
+com.example.pashuaahar.app-lifecycle-livedata-ktx-2.6.2-22 C:\Users\vardh\.gradle\caches\8.13\transforms\61ebf484a56f50f89888d03b4dbbfe9b\transformed\lifecycle-livedata-ktx-2.6.2\res
+com.example.pashuaahar.app-lifecycle-viewmodel-2.6.2-23 C:\Users\vardh\.gradle\caches\8.13\transforms\654b57c480b242c037e835e86dd4cd84\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.pashuaahar.app-fragment-1.6.0-24 C:\Users\vardh\.gradle\caches\8.13\transforms\674dee88c6e5496a5334355b88ef3d77\transformed\fragment-1.6.0\res
+com.example.pashuaahar.app-slidingpanelayout-1.2.0-25 C:\Users\vardh\.gradle\caches\8.13\transforms\6bfb5d3d539f8afc8c6557f060647b72\transformed\slidingpanelayout-1.2.0\res
+com.example.pashuaahar.app-lifecycle-viewmodel-savedstate-2.6.2-26 C:\Users\vardh\.gradle\caches\8.13\transforms\77860343df4e533b3fcfeec5f33a3b3d\transformed\lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.pashuaahar.app-navigation-fragment-ktx-2.7.4-27 C:\Users\vardh\.gradle\caches\8.13\transforms\80fc4e121ac1a71e887fc18b4c8a8a19\transformed\navigation-fragment-ktx-2.7.4\res
+com.example.pashuaahar.app-navigation-common-2.7.4-28 C:\Users\vardh\.gradle\caches\8.13\transforms\81aec60fcd282b432242e197671c361c\transformed\navigation-common-2.7.4\res
+com.example.pashuaahar.app-navigation-fragment-2.7.4-29 C:\Users\vardh\.gradle\caches\8.13\transforms\84f644db394514c84214eeceb0d285b2\transformed\navigation-fragment-2.7.4\res
+com.example.pashuaahar.app-lifecycle-process-2.6.2-30 C:\Users\vardh\.gradle\caches\8.13\transforms\8928f16c7f39fd87358230eb3b6dd942\transformed\lifecycle-process-2.6.2\res
+com.example.pashuaahar.app-lifecycle-livedata-2.6.2-31 C:\Users\vardh\.gradle\caches\8.13\transforms\97ecf563e6f23a5b2f3ad4ecbbe7d1e8\transformed\lifecycle-livedata-2.6.2\res
+com.example.pashuaahar.app-lifecycle-viewmodel-ktx-2.6.2-32 C:\Users\vardh\.gradle\caches\8.13\transforms\998737dd48ec245486f4c79f03142589\transformed\lifecycle-viewmodel-ktx-2.6.2\res
+com.example.pashuaahar.app-navigation-ui-2.7.4-33 C:\Users\vardh\.gradle\caches\8.13\transforms\9c9d7fd1855460fa20b390ed5dbe87d0\transformed\navigation-ui-2.7.4\res
+com.example.pashuaahar.app-core-ktx-1.12.0-34 C:\Users\vardh\.gradle\caches\8.13\transforms\9f9286de44667409a4a6e3cf30b3cb2e\transformed\core-ktx-1.12.0\res
+com.example.pashuaahar.app-core-1.12.0-35 C:\Users\vardh\.gradle\caches\8.13\transforms\a7a4614089776f37ccfdedb659a5b37c\transformed\core-1.12.0\res
+com.example.pashuaahar.app-transition-1.4.1-36 C:\Users\vardh\.gradle\caches\8.13\transforms\aa1862d4260e0aeb1ae460aee344ed32\transformed\transition-1.4.1\res
+com.example.pashuaahar.app-viewpager2-1.0.0-37 C:\Users\vardh\.gradle\caches\8.13\transforms\b1133b94f29e956fc98892cd98960e31\transformed\viewpager2-1.0.0\res
+com.example.pashuaahar.app-window-1.0.0-38 C:\Users\vardh\.gradle\caches\8.13\transforms\b49d2ebe2b063eadb37d81dd05329909\transformed\window-1.0.0\res
+com.example.pashuaahar.app-navigation-common-ktx-2.7.4-39 C:\Users\vardh\.gradle\caches\8.13\transforms\b57b16bda604fa5b95a83fd180d9b3f3\transformed\navigation-common-ktx-2.7.4\res
+com.example.pashuaahar.app-material-1.10.0-40 C:\Users\vardh\.gradle\caches\8.13\transforms\d5a73dc022c9e3d702ad3d0a07af6269\transformed\material-1.10.0\res
+com.example.pashuaahar.app-emoji2-1.2.0-41 C:\Users\vardh\.gradle\caches\8.13\transforms\da07428aa1775488ad252f88bdeb2f53\transformed\emoji2-1.2.0\res
+com.example.pashuaahar.app-lifecycle-livedata-core-2.6.2-42 C:\Users\vardh\.gradle\caches\8.13\transforms\fa6edfdc84c5042dcc0790956b7f6950\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.pashuaahar.app-lifecycle-livedata-core-ktx-2.6.2-43 C:\Users\vardh\.gradle\caches\8.13\transforms\fd160cf0e3f5c6b6676c3e05bf3a39a9\transformed\lifecycle-livedata-core-ktx-2.6.2\res
+com.example.pashuaahar.app-pngs-44 C:\Users\vardh\OneDrive\Desktop\MIND MATRIX\PashuAahar\PashuAahar\app\build\generated\res\pngs\debug
+com.example.pashuaahar.app-resValues-45 C:\Users\vardh\OneDrive\Desktop\MIND MATRIX\PashuAahar\PashuAahar\app\build\generated\res\resValues\debug
+com.example.pashuaahar.app-updated_navigation_xml-46 C:\Users\vardh\OneDrive\Desktop\MIND MATRIX\PashuAahar\PashuAahar\app\build\generated\updated_navigation_xml\debug
+com.example.pashuaahar.app-packageDebugResources-47 C:\Users\vardh\OneDrive\Desktop\MIND MATRIX\PashuAahar\PashuAahar\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.pashuaahar.app-packageDebugResources-48 C:\Users\vardh\OneDrive\Desktop\MIND MATRIX\PashuAahar\PashuAahar\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.pashuaahar.app-debug-49 C:\Users\vardh\OneDrive\Desktop\MIND MATRIX\PashuAahar\PashuAahar\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.pashuaahar.app-debug-50 C:\Users\vardh\OneDrive\Desktop\MIND MATRIX\PashuAahar\PashuAahar\app\src\debug\res
+com.example.pashuaahar.app-main-51 C:\Users\vardh\OneDrive\Desktop\MIND MATRIX\PashuAahar\PashuAahar\app\src\main\res

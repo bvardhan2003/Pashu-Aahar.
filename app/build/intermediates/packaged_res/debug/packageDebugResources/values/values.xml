@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:ns1="http://schemas.android.com/tools">
+    <color name="background">#F5F5F5</color>
+    <color name="error">#B00020</color>
+    <color name="on_background">#000000</color>
+    <color name="on_error">#FFFFFF</color>
+    <color name="on_primary">#FFFFFF</color>
+    <color name="on_secondary">#000000</color>
+    <color name="on_surface">#000000</color>
+    <color name="primary">#4CAF50</color>
+    <color name="primary_variant">#388E3C</color>
+    <color name="secondary">#FFC107</color>
+    <color name="secondary_variant">#FFA000</color>
+    <color name="surface">#FFFFFF</color>
+    <string name="app_name">Pashu-Aahar</string>
+    <string name="btn_generate_recipe">Generate Recipe</string>
+    <string name="desc_tracker">Compare your home-made feed cost vs. market branded feed over time.</string>
+    <string name="hint_breed">Breed (e.g., Jersey, Desi)</string>
+    <string name="hint_weight">Weight (in kg)</string>
+    <string name="hint_yield">Target Milk Yield (Liters/day)</string>
+    <string name="label_cow_profile">Cow Profile (Step 1)</string>
+    <string name="label_feed_recipe">Feed Recipe (Step 2)</string>
+    <string name="msg_fill_all">Please fill all fields</string>
+    <string name="placeholder_recipe">Mix 2kg Maize + 1kg Cake</string>
+    <string name="title_profile">Profile &amp; Recipe</string>
+    <string name="title_tips">Vet Tips</string>
+    <string name="title_tracker">Cost Tracker</string>
+    <string name="title_tracker_savings">Cost Savings Tracker</string>
+    <style name="Theme.PashuAahar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+        
+        <item name="android:statusBarColor" ns1:targetApi="l">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>

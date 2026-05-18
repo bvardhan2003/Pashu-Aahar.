@@ -1,0 +1,22 @@
+[
+    {
+        "merged": "com.example.pashuaahar.app-mergeDebugResources-47:/layout/item_tip.xml",
+        "source": "com.example.pashuaahar.app-main-50:/layout/item_tip.xml"
+    },
+    {
+        "merged": "com.example.pashuaahar.app-mergeDebugResources-47:/layout/activity_main.xml",
+        "source": "com.example.pashuaahar.app-main-50:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.pashuaahar.app-mergeDebugResources-47:/layout/fragment_profile.xml",
+        "source": "com.example.pashuaahar.app-main-50:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.pashuaahar.app-mergeDebugResources-47:/layout/fragment_tracker.xml",
+        "source": "com.example.pashuaahar.app-main-50:/layout/fragment_tracker.xml"
+    },
+    {
+        "merged": "com.example.pashuaahar.app-mergeDebugResources-47:/layout/fragment_tips.xml",
+        "source": "com.example.pashuaahar.app-main-50:/layout/fragment_tips.xml"
+    }
+]

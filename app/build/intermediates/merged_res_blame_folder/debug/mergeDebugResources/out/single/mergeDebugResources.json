@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\layout_activity_main.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\menu_bottom_nav_menu.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\menu\\bottom_nav_menu.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\layout_fragment_tracker.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\layout\\fragment_tracker.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\mipmap_ic_launcher.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\mipmap\\ic_launcher.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\layout_fragment_profile.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\layout\\fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.pashuaahar.app-debug-48:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.pashuaahar.app-main-50:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\drawable_ic_launcher_background.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\drawable\\ic_launcher_background.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\layout_item_tip.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\layout\\item_tip.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\layout_fragment_tips.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\layout\\fragment_tips.xml"
+    },
+    {
+        "merged": "com.example.pashuaahar.app-debug-48:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.pashuaahar.app-main-50:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\mipmap_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\mipmap\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\drawable_ic_launcher_foreground.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\drawable\\ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\mipmap-anydpi-v26\\ic_launcher_round.xml"
+    },
+    {
+        "merged": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-debug-48:\\mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "C:\\Users\\vardh\\.gradle\\daemon\\8.13\\com.example.pashuaahar.app-main-50:\\mipmap-anydpi-v26\\ic_launcher.xml"
+    }
+]
